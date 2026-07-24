@@ -1,3 +1,9 @@
+
+
+## 🔗 Explore the App
+
+[**Click here to explore kinetic-typography**](https://zfryrgnci.github.io/kinetic-typography)
+
 <div align="center">
   <img src="https://img.shields.io/badge/Status-Active-success.svg?style=for-the-badge" alt="Status" />
   <img src="https://img.shields.io/badge/Tech-WebGL_|_GLSL-blue.svg?style=for-the-badge" alt="Tech" />
